@@ -538,6 +538,7 @@
 
     /* ─── FAVORITES (Amazon affiliate) ──────────────────────────────── */
     #favorites { border-top: 1px solid var(--stone-lt); }
+    .favorites-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
 
     .favorite-tag {
       font-size: 0.64rem;
@@ -855,7 +856,6 @@
     1. Auf amazon.de eingeloggt das Produkt öffnen.
     2. In der SiteStripe-Leiste oben auf „Text“ klicken und den Kurzlink (amzn.to/…) kopieren.
     3. Eine Karte unten kopieren, Name, Kategorie und Beschreibung anpassen und den Link bei href eintragen.
-    Die Beispielkarten unten sind Platzhalter – ersetzen oder löschen, bevor die Seite online geht.
   -->
   <section id="favorites">
     <div class="section-label reveal">Favorites</div>
@@ -864,40 +864,14 @@
       Gear and everyday things I own, use, and would buy again.
     </p>
 
-    <div class="playlists-grid">
+    <div class="playlists-grid favorites-grid">
 
-      <!-- Produkt 1 (Platzhalter) -->
+      <!-- Produkt: Beurer TL 45 -->
       <div class="playlist-card reveal">
-        <span class="favorite-tag">Studio</span>
-        <p class="playlist-name">Produktname</p>
-        <p class="playlist-desc">Ein, zwei Sätze, warum du es magst und wofür du es benutzt.</p>
-        <a href="#" class="playlist-link" target="_blank" rel="sponsored noopener">
-          View on Amazon
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-      <!-- Produkt 2 (Platzhalter) -->
-      <div class="playlist-card reveal reveal-delay-1">
-        <span class="favorite-tag">Guitar</span>
-        <p class="playlist-name">Produktname</p>
-        <p class="playlist-desc">Ein, zwei Sätze, warum du es magst und wofür du es benutzt.</p>
-        <a href="#" class="playlist-link" target="_blank" rel="sponsored noopener">
-          View on Amazon
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-      <!-- Produkt 3 (Platzhalter) -->
-      <div class="playlist-card reveal reveal-delay-2">
-        <span class="favorite-tag">Everyday</span>
-        <p class="playlist-name">Produktname</p>
-        <p class="playlist-desc">Ein, zwei Sätze, warum du es magst und wofür du es benutzt.</p>
-        <a href="#" class="playlist-link" target="_blank" rel="sponsored noopener">
+        <span class="favorite-tag">Desk</span>
+        <p class="playlist-name">Beurer TL 45 Daylight Lamp</p>
+        <p class="playlist-desc">Daylight on my desk through the darker months. Three colour temperatures to keep long working days bright and my rhythm steady.</p>
+        <a href="https://link.amazon/B09quj01N" class="playlist-link" target="_blank" rel="sponsored noopener">
           View on Amazon
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
             <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
