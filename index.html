@@ -705,10 +705,10 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#music">Music</a></li>
-      <li><a href="#listen">Listen</a></li>
-      <li><a href="#playlists">Playlists</a></li>
       <li><a href="#shop">Shop</a></li>
       <li><a href="#favorites">Favorites</a></li>
+      <li><a href="#listen">Listen</a></li>
+      <li><a href="#playlists">Playlists</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -794,6 +794,86 @@
 
       </div>
     </div>
+  </section>
+
+  <!-- ─── SHOP ──────────────────────────────────────────────────────────── -->
+  <section id="shop">
+    <div class="inner">
+      <div class="section-label reveal">Shop</div>
+      <div class="shop-inner reveal reveal-delay-1">
+        <h2>Get my first tabs.</h2>
+        <p>Learn to play my songs — fingerstyle guitar tabs available now on Ko-fi.</p>
+        <a href="https://ko-fi.com/simonburkhardt/shop" class="hero-cta" target="_blank" rel="noopener" style="margin-top: 0.5rem;">
+          Open shop
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FAVORITES (Amazon affiliate) ─────────────────────────────────── -->
+  <!--
+    So fügst du ein Produkt hinzu:
+    1. Auf amazon.de eingeloggt das Produkt öffnen.
+    2. In der SiteStripe-Leiste oben auf „Text“ klicken und den Kurzlink (amzn.to/…) kopieren.
+    3. Eine Karte unten kopieren, Name, Kategorie und Beschreibung anpassen und den Link bei href eintragen.
+  -->
+  <section id="favorites">
+    <div class="section-label reveal">Favorites</div>
+    <h2 class="reveal">Things I actually use.</h2>
+    <p class="reveal" style="color: var(--text-soft); margin-bottom: 3rem; max-width: 44ch;">
+      Gear and everyday things I own, use, and would buy again.
+    </p>
+
+    <div class="playlists-grid favorites-grid">
+
+      <!-- Produkt: BOSS RC-600 -->
+      <div class="playlist-card reveal">
+        <span class="favorite-tag">Music</span>
+        <p class="playlist-name">BOSS RC-600 Loop Station</p>
+        <p class="playlist-desc">The heart of my live setup. Six tracks of loops under my feet, so one guitar can build a whole layered soundscape.</p>
+        <a href="https://link.amazon/B00Zm6M4t" class="playlist-link" target="_blank" rel="sponsored noopener">
+          View on Amazon
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Produkt: Mackie FreePlay LIVE -->
+      <div class="playlist-card reveal reveal-delay-1">
+        <span class="favorite-tag">Music</span>
+        <p class="playlist-name">Mackie FreePlay LIVE</p>
+        <p class="playlist-desc">My busking amp. Battery-powered and easy to carry, so guitar and voice go wherever I play: street corners, parks, open-air evenings.</p>
+        <a href="https://link.amazon/B00TSygyS" class="playlist-link" target="_blank" rel="sponsored noopener">
+          View on Amazon
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Produkt: Beurer TL 45 -->
+      <div class="playlist-card reveal reveal-delay-2">
+        <span class="favorite-tag">Desk</span>
+        <p class="playlist-name">Beurer TL 45 Daylight Lamp</p>
+        <p class="playlist-desc">Daylight on my desk through the darker months. Three colour temperatures to keep long working days bright and my rhythm steady.</p>
+        <a href="https://link.amazon/B09quj01N" class="playlist-link" target="_blank" rel="sponsored noopener">
+          View on Amazon
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+
+    <p class="affiliate-note reveal">
+      Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Links in diesem Bereich sind Affiliate-Links (Werbung) –
+      für dich ändert sich am Preis nichts. · As an Amazon Associate I earn from qualifying purchases.
+    </p>
   </section>
 
   <!-- ─── LISTEN ────────────────────────────────────────────────────────── -->
@@ -940,86 +1020,6 @@
       </div>
 
     </div>
-  </section>
-
-  <!-- ─── SHOP ──────────────────────────────────────────────────────────── -->
-  <section id="shop">
-    <div class="inner">
-      <div class="section-label reveal">Shop</div>
-      <div class="shop-inner reveal reveal-delay-1">
-        <h2>Get my first tabs.</h2>
-        <p>Learn to play my songs — fingerstyle guitar tabs available now on Ko-fi.</p>
-        <a href="https://ko-fi.com/simonburkhardt/shop" class="hero-cta" target="_blank" rel="noopener" style="margin-top: 0.5rem;">
-          Open shop
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── FAVORITES (Amazon affiliate) ─────────────────────────────────── -->
-  <!--
-    So fügst du ein Produkt hinzu:
-    1. Auf amazon.de eingeloggt das Produkt öffnen.
-    2. In der SiteStripe-Leiste oben auf „Text“ klicken und den Kurzlink (amzn.to/…) kopieren.
-    3. Eine Karte unten kopieren, Name, Kategorie und Beschreibung anpassen und den Link bei href eintragen.
-  -->
-  <section id="favorites">
-    <div class="section-label reveal">Favorites</div>
-    <h2 class="reveal">Things I actually use.</h2>
-    <p class="reveal" style="color: var(--text-soft); margin-bottom: 3rem; max-width: 44ch;">
-      Gear and everyday things I own, use, and would buy again.
-    </p>
-
-    <div class="playlists-grid favorites-grid">
-
-      <!-- Produkt: Beurer TL 45 -->
-      <div class="playlist-card reveal">
-        <span class="favorite-tag">Desk</span>
-        <p class="playlist-name">Beurer TL 45 Daylight Lamp</p>
-        <p class="playlist-desc">Daylight on my desk through the darker months. Three colour temperatures to keep long working days bright and my rhythm steady.</p>
-        <a href="https://link.amazon/B09quj01N" class="playlist-link" target="_blank" rel="sponsored noopener">
-          View on Amazon
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-    <!-- Produkt: Mackie FreePlay LIVE -->
-      <div class="playlist-card reveal reveal-delay-1">
-        <span class="favorite-tag">Music</span>
-        <p class="playlist-name">Mackie FreePlay LIVE</p>
-        <p class="playlist-desc">My busking amp. Battery-powered and easy to carry, so guitar and voice go wherever I play: street corners, parks, open-air evenings.</p>
-        <a href="https://link.amazon/B00TSygyS" class="playlist-link" target="_blank" rel="sponsored noopener">
-          View on Amazon
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-    <!-- Produkt: BOSS RC-600 -->
-      <div class="playlist-card reveal reveal-delay-2">
-        <span class="favorite-tag">Music</span>
-        <p class="playlist-name">BOSS RC-600 Loop Station</p>
-        <p class="playlist-desc">The heart of my live setup. Six tracks of loops under my feet, so one guitar can build a whole layered soundscape.</p>
-        <a href="https://link.amazon/B00Zm6M4t" class="playlist-link" target="_blank" rel="sponsored noopener">
-          View on Amazon
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:0.8rem">
-            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </a>
-      </div>
-
-    </div>
-
-    <p class="affiliate-note reveal">
-      Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Links in diesem Bereich sind Affiliate-Links (Werbung) –
-      für dich ändert sich am Preis nichts. · As an Amazon Associate I earn from qualifying purchases.
-    </p>
   </section>
 
   <!-- ─── CONTACT ───────────────────────────────────────────────────────── -->
